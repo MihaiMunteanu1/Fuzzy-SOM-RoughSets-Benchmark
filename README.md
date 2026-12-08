@@ -1,6 +1,6 @@
 # Fuzzy-SOM-RoughSets-Benchmark
 
-Comparative benchmark of three methods of different nature—**Fuzzy k-NN**, **Self-Organizing Maps (SOM)**, and **Variable Precision Rough Sets**—on the *Predict Students' Dropout and Academic Success* dataset (UCI 697), developed for the **Advanced Methods in Data Analysis (AMDA)** course (Report 2).
+Comparative benchmark of three methods of different nature—**Fuzzy k-NN**, **Self-Organizing Maps (SOM)**, and **Variable Precision Rough Sets**—on the *Predict Students' Dropout and Academic Success* dataset (UCI 697).
 
 ## Dataset & Experimental Setup
 - **Dataset:** `students_dropout.csv` — 4,424 students, 34 attributes, 3 target classes:
