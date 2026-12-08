@@ -1,0 +1,4 @@
+Class,Students,Lower approx.,"beta-lower (>= 80%, >= 20 st.)",Upper approx.,Boundary,Accuracy of approx.
+Dropout,1421,0,870,4424,4424,0.0
+Enrolled,794,0,0,4424,4424,0.0
+Graduate,2209,0,1817,4424,4424,0.0

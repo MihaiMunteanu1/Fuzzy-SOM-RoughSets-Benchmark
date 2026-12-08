@@ -1,0 +1,4 @@
+,Nature,What it gives besides the class,Needs,Hyper-parameter
+Fuzzy k-NN,"fuzzy, instance-based (neighbours)",membership degree to every class (how sure),distance -> one-hot + scaling,k
+SOM,"neural network, unsupervised map",a 2D map of the students and feature planes,distance -> one-hot + scaling,map size
+Rough sets,"set theory, rules","if-then rules, certain vs. uncertain students",categories -> discretisation,"intervals, reduct size"

@@ -1,0 +1,3 @@
+part,Dropout,Enrolled,Graduate
+test (20%),284,159,442
+train (80%),1137,635,1767

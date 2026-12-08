@@ -1,0 +1,4 @@
+,Accuracy,F1 macro,G-mean
+Fuzzy k-NN,0.706,0.619,0.549
+SOM,0.661,0.533,0.392
+Rough sets,0.718,0.643,0.601

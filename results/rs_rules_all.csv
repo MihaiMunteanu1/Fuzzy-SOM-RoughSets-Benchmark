@@ -1,0 +1,8 @@
+IF,THEN,Support,Certainty
+"CU 2nd sem (approved) = (5.0, 6.0]",Graduate,965,0.83
+"CU 2nd sem (approved) = (-inf, 0.0]",Dropout,870,0.84
+"CU 2nd sem (approved) = (4.0, 5.0]",Graduate,726,0.62
+"CU 2nd sem (approved) = (2.0, 4.0]",Enrolled,699,0.41
+"CU 2nd sem (approved) = (7.0, inf]",Graduate,521,0.83
+"CU 2nd sem (approved) = (6.0, 7.0]",Graduate,331,0.81
+"CU 2nd sem (approved) = (0.0, 2.0]",Dropout,312,0.65

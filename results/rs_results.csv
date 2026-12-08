@@ -1,0 +1,2 @@
+Intervals,Max reduct size,Reduct size,gamma beta (train),Rules,Accuracy,F1 macro,G-mean,F1 Dropout,Recall Dropout,F1 Enrolled,Recall Enrolled,F1 Graduate,Recall Graduate,Reduct
+8,2,2,0.607,13,0.7175141242937854,0.6428403637705964,0.6012952071889078,0.7015503875968992,0.6373239436619719,0.3961038961038961,0.3836477987421384,0.8308668076109936,0.8891402714932126,Curricular units 2nd sem (approved) | Nacionality
